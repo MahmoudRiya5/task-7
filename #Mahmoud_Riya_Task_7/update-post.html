@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- bootstrap css link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css"
+    integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <title>updating new post</title>
+</head>
+
+<body>
+  <nav class="navbar navbar-dark bg-dark mb-4">
+    <div class="container">
+      <a href="posts.html" class="navbar-brand">Discard</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="card p-4">
+      <h2 class="mb-4">Updating post</h2>
+
+      <form id="update-post-form">
+        <div class="mb-3">
+          <label class="form-label">New title</label>
+          <input type="text" id="update-title" class="form-control" required>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">New body</label>
+          <textarea id="update-body" class="form-control" rows="4" required></textarea>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Updating the author (User ID)</label>
+          <select id="update-user-select" class="form-select" required>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-warning w-100">Update</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- bootstrap js link -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.min.js"
+    integrity="sha512-nKXmKvJyiGQy343jatQlzDprflyB5c+tKCzGP3Uq67v+lmzfnZUi/ZT+fc6ITZfSC5HhaBKUIvr/nTLCV+7F+Q=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <!-- my javascript style link -->
+  <script src="./assets/javascript/update-post.js"></script>
+</body>
+
+</html>

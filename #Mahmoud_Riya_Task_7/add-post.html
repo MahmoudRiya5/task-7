@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- bootstrap css link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css"
+    integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <title>adding new post</title>
+</head>
+
+<body>
+  <nav class="navbar navbar-dark bg-dark mb-4">
+    <div class="container">
+      <a href="posts.html" class="navbar-brand">Back</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="card p-4">
+      <h2 class="mb-4">Adding new</h2>
+
+      <form id="add-post-form">
+        <div class="mb-3">
+          <label class="form-label">New post title</label>
+          <input type="text" id="post-title" class="form-control" required
+            placeholder="Please insert the new post title here">
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">New post body </label>
+          <textarea id="post-body" class="form-control" rows="4" required
+            placeholder="Type the new post body ..."></textarea>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Choose the post author (User ID)</label>
+          <select id="user-select" class="form-select" required>
+            <option value="">Uploading the new post</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-success w-100">Post</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- bootstrap js link -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.min.js"
+    integrity="sha512-nKXmKvJyiGQy343jatQlzDprflyB5c+tKCzGP3Uq67v+lmzfnZUi/ZT+fc6ITZfSC5HhaBKUIvr/nTLCV+7F+Q=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <!-- my javascript style link -->
+  <script src="./assets/javascript/add-post.js"></script>
+</body>
+
+</html>
